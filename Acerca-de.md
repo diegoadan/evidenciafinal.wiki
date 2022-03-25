@@ -1,0 +1,1 @@
+Este es un repositorio de un software desarrollado en Java que nos permite simular un sistema de administración de citas para una clinica.
